@@ -75,13 +75,13 @@ NECST の開発/動作試験などを行うために、NECST Server をセット
 - NTP サーバーへの接続状況を確認 :: `ntpq -p`
 
 ### 3.4 python 関連パッケージのインストール
-`bash 04_install_python.py`
+`bash 04_install_python.sh`
 
 ### 3.5 ROS のインストール
-`bash 05_install_ros.py`
+`bash 05_install_ros.sh`
 
 ### 3.6 GUI のインストール
-`bash 05_install_gui.py`
+`bash 05_install_gui.sh`
 - VNC のログインパスワードを設定するように言われるので、パスワードを入力
 
 ### 3.7 その他の設定
@@ -115,16 +115,16 @@ amigos でログインします
 
 
 ### 4.1 amigos アカウントの設定
-`bash 11_setup_account.py`
+`bash 11_setup_account.sh`
 - VNC のログインパスワードを設定するように言われるので、パスワードを入力
 
 
 ### 4.2 python / anaconda をインストール
-`bash 12_install_anaconda.py`
+`bash 12_install_anaconda.sh`
 
 
 ### 4.3 NECST をセットアップ
-`bash 13_setup_necst.py`
+`bash 13_setup_necst.sh`
 
 ### 4.4 NECST を起動する
 - 端末 1 : 
