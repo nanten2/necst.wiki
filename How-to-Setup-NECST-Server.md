@@ -81,7 +81,7 @@ NECST の開発/動作試験などを行うために、NECST Server をセット
 `bash 05_install_ros.sh`
 
 ### 3.6 GUI のインストール
-`bash 05_install_gui.sh`
+`bash 06_install_gui.sh`
 - VNC のログインパスワードを設定するように言われるので、パスワードを入力
 
 ### 3.7 その他の設定
@@ -130,7 +130,9 @@ amigos でログインします
 - 端末 1 : 
   - `roscore`
 - 端末 2 :
-  - `python ~/ros/src/necst/ROS/ROS_dome.py`
+  - ipython
+  - $`import ROS_controller`
+  - $`con = ROS_controller.controller()`
 
 
 
