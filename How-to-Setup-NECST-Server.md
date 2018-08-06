@@ -134,7 +134,17 @@ amigos でログインします
   - $`import ROS_controller`
   - $`con = ROS_controller.controller()`
 
+### 4.5 ROS monitor のセットアップ
+`bash 14_setup_monitor.sh`
+- もし、pip が入ってない場合は necst ユーザーで sudo apt install python-pip を実行する
 
+### 4.6 Monitor を起動する
+- monitor.js に書かれている IP アドレス(デフォルト:192.168.100.236) を仮想マシンの IP アドレスに変更する(1 箇所のみ)
+　　- `emacs ~/ros/src/necst-monitor/contents/monitor.js `
+- 端末 3 :
+  - roslaunch necst-monitor monitor.launch
+- web で「自身の IP アドレス:8000 」で検索 (例 : 192.168.100.236:8000)
+- 無事に表示されれば成功
 
 ## 5. 開発者のためのセットアップ
 開発環境用にセットアップする場合は、下記も行います。
