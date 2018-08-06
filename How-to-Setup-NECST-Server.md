@@ -80,7 +80,7 @@ NECST の開発/動作試験などを行うために、NECST Server をセット
 
 ### 3.5 ROS のインストール
 `bash 05_install_ros.sh`
-- ※ Ubuntu18/melodic の場合は `bash 05_install_ros.sh`
+- ※ Ubuntu18/melodic の場合は `bash 05_install_ros_melodic.sh`
 
 ### 3.6 GUI のインストール
 `bash 06_install_gui.sh`
