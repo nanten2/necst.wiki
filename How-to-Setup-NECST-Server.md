@@ -54,6 +54,7 @@ NECST の開発/動作試験などを行うために、NECST Server をセット
 ### 3.0 setup スクリプトを取得します
 - `mkdir ~/git`
 - `git clone https://github.com/nanten2/necst.git ~/git/necst`
+- ※ git コマンドがない場合は `sudo apt-get install git`
 
 以降は、setup スクリプトを順番に実行して行きます
 - `cd ~/git/necst/setup_scripts`
