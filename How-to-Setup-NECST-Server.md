@@ -79,6 +79,7 @@ NECST の開発/動作試験などを行うために、NECST Server をセット
 
 ### 3.5 ROS のインストール
 `bash 05_install_ros.sh`
+- ※ Ubuntu18/melodic の場合は `bash 05_install_ros.sh`
 
 ### 3.6 GUI のインストール
 `bash 06_install_gui.sh`
@@ -117,7 +118,7 @@ amigos でログインします
 ### 4.1 amigos アカウントの設定
 `bash 11_setup_account.sh`
 - VNC のログインパスワードを設定するように言われるので、パスワードを入力
-
+- ※ Ubuntu18/melodic の場合は `bash 11_setup_account_melodic.sh`
 
 ### 4.2 python / anaconda をインストール
 `bash 12_install_anaconda.sh`
@@ -160,6 +161,5 @@ git にユーザー情報を登録します
   - `machine github.com`
   - `login {githubのusername}`
   - `password {生成した token}`
-
 
 
