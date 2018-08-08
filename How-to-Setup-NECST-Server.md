@@ -126,7 +126,12 @@ amigos でログインします
 
 
 ### 4.3 NECST をセットアップ
+- path を通す
+`source ~/.bashrc`
+- セットアップ
 `bash 13_setup_necst.sh`
+- 再び path を通す
+`source ~/.bashrc`
 
 ### 4.4 NECST を起動する
 - 端末 1 : 
@@ -162,5 +167,4 @@ git にユーザー情報を登録します
   - `machine github.com`
   - `login {githubのusername}`
   - `password {生成した token}`
-
 
