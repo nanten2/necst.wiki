@@ -84,7 +84,7 @@ run setup script in order hereafter
 `bash 06_install_gui.sh`
 - input login-password of VNC
 
-### 3.7 その他の設定
+### 3.7 Other setting
 
 ### 3.7.1 set up IP address
 - check default setting  :: `ip a`
