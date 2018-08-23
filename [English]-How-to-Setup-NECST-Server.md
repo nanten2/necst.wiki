@@ -1,6 +1,6 @@
 # Purpose
-This page introduces a process of setting up NECST Server in order to develop NECST and to examine controll system.
-If necessary, you select different choices.
+- This page introduces a process of setting up NECST Server in order to develop NECST and to examine controll system.
+- If necessary, you select different choices.
 
 # Summary
 Install　the following items.
