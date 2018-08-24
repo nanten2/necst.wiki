@@ -136,6 +136,6 @@ run setup script in order hereafter
   - $`import ROS_controller`
   - $`con = ROS_controller.controller()`
 
-### 4.5 set up ROS monito
+### 4.5 set up ROS monitor
 `bash 14_setup_monitor.sh`
 
