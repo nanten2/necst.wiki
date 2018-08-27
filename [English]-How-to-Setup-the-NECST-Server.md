@@ -1,6 +1,5 @@
 # Purpose
 - This page introduces a process of setting up the NECST Server in order to develop NECST and to examine the controll system.
-- If necessary, you select different choices.
 
 # Summary
 Install　the following items.
@@ -25,9 +24,9 @@ Install　the following items.
   - Select "United States"
 - Configure the keyboard
   - Detect keyboard layout?  --  Select "no"
-  - Select "Japanese - Japanese"
+  - Select "Japanese - Japanese" or any type you have
 - Configure the network :
-  - Hostname -- input "necst" (If necessary, please input optional name.) 
+  - Hostname -- input "necst"  
 - Set up users and passwords :
   - Full name -- necst
   - Username -- necst
@@ -50,9 +49,9 @@ Install　the following items.
 
 
 ## 3. environment set up
-log in (input password)
+log in (input your password)
 
-### 3.0 get the setup script
+### 3.0 obtain the setup script
 - `mkdir ~/git`
 - `git clone https://github.com/nanten2/necst.git ~/git/necst`
 
@@ -93,7 +92,7 @@ run setup script in the order of the steps written hereafter
 - set up the IP address 
   - edit in /etc/network/interfaces :: `sudo emacs /etc/network/interfaces`
   - reference: [~/git/necst/config/etc-network-interfaces.nagoya](https://github.com/nanten2/necst/blob/master/config/etc-network-interfaces.nagoya) 
-  - attention : interfce name is comformed to the name examined by `ip a` 
+  - attention : interfce name should be the same as listed by the command `ip a` 
 - apply the setting by rebooting PC
   - `sudo reboot`
 
@@ -102,7 +101,7 @@ make the user "amigos"
 - `sudo adduser amigos`
   - input password
 
-## 4. install NECST package
+## 4. install the NECST package
 log in as amigos 
 
 ### 4.0 obtain the setup script
@@ -112,7 +111,7 @@ log in as amigos
 run the setup script in the order of steps written hereafter
 - `cd ~/git/necst/setup_scripts`
 
-### 4.1 set up the amigos account
+### 4.1 set up the account "amigos"
 `bash 11_setup_account_melodic.sh`
 - set up VNC
 
