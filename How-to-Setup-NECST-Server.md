@@ -99,7 +99,7 @@ NECST の開発/動作試験などを行うために、NECST Server をセット
 - IP アドレスなどを設定(Ubuntu18)
   - /etc/netplan/01-netcfg.yaml を編集します :: `sudo emacs /etc/netplan/01-netcfg.yaml`
   - 参考: [~/git/necst/config/01-netcfg.yaml](https://github.com/nanten2/necst/blob/master/config/01-netcfg.yaml) 
-  - 01-netcfg.yaml がない場合は /etc/netplan/50-cloud-init.yaml を編集
+  - /etc/netplan/01-netcfg.yaml がない場合は /etc/netplan/50-cloud-init.yaml を編集
   - 注意: インターフェース名は、`ip a` で調べたものと一致させます
 - 計算機を再起動し、設定を反映
   - `sudo reboot`
