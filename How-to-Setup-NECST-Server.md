@@ -92,9 +92,14 @@ NECST の開発/動作試験などを行うために、NECST Server をセット
 - 設定の確認 :: `ip a`
   - [実行結果の例](https://gist.github.com/ars096/eacf1b925c9e4d3aeb6d29243adfdd2b#file-gistfile1-txt)
  (インターフェース名 : enp0s31f6)
-- IP アドレスなどを設定
+- IP アドレスなどを設定(Ubuntu16)
   - /etc/network/interfaces を編集します :: `sudo emacs /etc/network/interfaces`
   - 参考: [~/git/necst/config/etc-network-interfaces.nagoya](https://github.com/nanten2/necst/blob/master/config/etc-network-interfaces.nagoya) 
+  - 注意: インターフェース名は、`ip a` で調べたものと一致させます
+- IP アドレスなどを設定(Ubuntu18)
+  - /etc/netplan/01-netcfg.yaml を編集します :: `sudo emacs /etc/netplan/01-netcfg.yaml`
+  - 参考: [~/git/necst/config/01-netcfg.yaml](https://github.com/nanten2/necst/blob/master/config/01-netcfg.yaml) 
+  - 01-netcfg.yaml がない場合は /etc/netplan/50-cloud-init.yaml を編集
   - 注意: インターフェース名は、`ip a` で調べたものと一致させます
 - 計算機を再起動し、設定を反映
   - `sudo reboot`
@@ -167,4 +172,3 @@ git にユーザー情報を登録します
   - `machine github.com`
   - `login {githubのusername}`
   - `password {生成した token}`
-
