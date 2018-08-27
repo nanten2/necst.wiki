@@ -2,7 +2,7 @@
 - This page introduces a process of setting up the NECST Server in order to develop NECST and to examine the controll system.
 
 # Summary
-Install　the following items.
+Install the following items.
 - Ubuntu 18.04 LTS
 - anaconda3-4.4.0 (python 3.6.1)
 - ROS (melodic)
