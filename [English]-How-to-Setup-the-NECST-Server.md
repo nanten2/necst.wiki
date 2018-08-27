@@ -90,7 +90,7 @@ run setup script in the order of the steps written hereafter
   - [example](https://gist.github.com/ars096/eacf1b925c9e4d3aeb6d29243adfdd2b#file-gistfile1-txt)
  (interface name : enp0s31f6)
 - set up the IP address 
-  - edit in /etc/network/interfaces :: `sudo emacs /etc/network/interfaces`
+  - edit in /etc/netplan/01-netcfg.yaml :: `sudo emacs /etc/netplan/01-netcfg.yaml`
   - reference: [~/git/necst/config/etc-network-interfaces.nagoya](https://github.com/nanten2/necst/blob/master/config/etc-network-interfaces.nagoya) 
   - attention : interfce name should be the same as listed by the command `ip a` 
 - apply the setting by rebooting PC
@@ -137,4 +137,3 @@ run the setup script in the order of steps written hereafter
 
 ### 4.5 set up the ROS monitor
 `bash 14_setup_monitor.sh`
-
