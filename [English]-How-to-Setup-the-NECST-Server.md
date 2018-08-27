@@ -91,7 +91,7 @@ run setup script in the order of the steps written hereafter
  (interface name : enp0s31f6)
 - set up the IP address 
   - edit in /etc/netplan/01-netcfg.yaml :: `sudo emacs /etc/netplan/01-netcfg.yaml`
-  - reference: [~/git/necst/config/etc-network-interfaces.nagoya](https://github.com/nanten2/necst/blob/master/config/etc-network-interfaces.nagoya) 
+  - reference: [~/git/necst/config/01-netcfg.yaml](https://github.com/nanten2/necst/blob/master/config/01-netcfg.yaml) 
   - attention : interfce name should be the same as listed by the command `ip a` 
 - apply the setting by rebooting PC
   - `sudo reboot`
